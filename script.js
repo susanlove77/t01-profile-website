@@ -8,6 +8,12 @@ document.querySelectorAll(".detail-button[aria-controls]").forEach((button) => {
   const panel = document.getElementById(button.getAttribute("aria-controls"));
   if (!panel) return;
 
+  const card = button.closest(".trait-card");
+  const sarList = card?.querySelector(".sar-list");
+  const evidence = card?.querySelector(".trait-evidence");
+  if (sarList) panel.prepend(sarList);
+  if (evidence) panel.append(evidence);
+
   button.addEventListener("click", () => {
     const expanded = button.getAttribute("aria-expanded") === "true";
     button.setAttribute("aria-expanded", String(!expanded));
@@ -18,6 +24,10 @@ document.querySelectorAll(".detail-button[aria-controls]").forEach((button) => {
   });
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  document.querySelectorAll('.detail-button[aria-expanded="true"]').forEach((button) => button.click());
+});
 // Reveal content only when IntersectionObserver is available. Without it,
 // all content remains visible so unsupported browsers never lose information.
 const revealItems = document.querySelectorAll(".reveal");
