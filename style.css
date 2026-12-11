@@ -2271,3 +2271,37 @@ html[data-theme="day"] .hood-visual {
         white-space: normal !important;
         padding: 4px 10px !important;
       }
+
+     /* ==========================================================================
+        상단 버튼 & 프로필 상태 말풍선 한 줄 유지 (원본 프레임 유지)
+        ========================================================================== */
+      .theme-segment {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        padding: 4px 8px !important;
+      }
+
+      .theme-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 5px !important;
+        padding: 5px 10px !important;
+        white-space: nowrap !important;
+      }
+
+      html[data-theme="night"] .theme-btn.is-active,
+      html[data-theme="night"] .theme-btn[aria-pressed="true"] {
+        color: #0b1120 !important;
+      }
+
+      html[data-theme="night"] .theme-btn.is-active svg,
+      html[data-theme="night"] .theme-btn[aria-pressed="true"] svg {
+        stroke: #0b1120 !important;
+        fill: #0b1120 !important;
+      }
+
+      .portrait-status-chip {
+        white-space: nowrap !important;
+        width: max-content !important;
+      }
