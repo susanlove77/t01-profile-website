@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="ko" data-theme="night" data-theme-mode="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1322" id="meta-theme-color">
+  <meta name="description" content="중국학과와 독어독문학과를 복수전공한 조정화의 소개입니다. SKT ALEPH에서 네트워크와 정보보안을 배우고 있습니다.">
+  <title>조정화 | 자기소개</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='8' fill='%230c1322'/%3E%3Cpath d='M15 72 38 27h12L27 72H15Zm28 0 23-45h15L58 72H43Z' fill='%23fcee0a'/%3E%3Cpath d='M63 51h24' stroke='%2300f0ff' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 12mm;
+      }
+
+      /* 1. 브라우저 인쇄 시 배경색 및 포인트 컬러 유지 */
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* 2. 페이지 잘림 방지 및 모든 요소 위치(position) 강제 초기화 */
+      html, body, main, section, div, article, button, span {
+        overflow: visible !important;
+        overflow-x: visible !important;
+        overflow-y: visible !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        position: static !important;
+        clip-path: none !important;
+        transform: none !important;
+      }
+
+      /* 3. 상단 바, 움직이는 효과, 불필요 장식만 숨김 */
+      header, .site-header, .skip-link, .scroll-progress-track,
+      .hero-hud-wipe, .portrait-scan-wipe,
+      .server-visual, .hood-visual, .folder-visual,
+      .spotlight-card::after, .portrait-box::before {
+        display: none !important;
+        content: none !important;
+      }
+
+      /* 4. 모든 다단 그리드·플렉스를 1단 블록으로 펼쳐서 겹침 방지 */
+      .dashboard-shell, .hero-panel, .hero-content, .hero-left, .hero-right,
+      .section-panel, .section-header, .trait-grid-3, .interest-grid-4,
+      .career-split-layout, .career-roles-col, .career-goals-col,
+      .split-row-2, .evidence-artifacts-grid, .sar-grid-3,
+      .roadmap-bar, .roadmap-steps, .project-stack, .footer-inner {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+      }
+
+      /* 5. 투명하게 숨겨진 스크롤 애니메이션(.reveal) 강제 표시 */
+      .reveal, .reveal.reveal-ready {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+      }
+
+      /* 6. 현재 선택된 밤/낮 테마 색상 유지 */
+      html, body {
+        background: var(--bg) !important;
+        color: var(--text) !important;
+        font-size: 10pt !important;
+        line-height: 1.5 !important;
+      }
+
+      /* 7. 프로필 영역 겹침 해결 (<button> 강제 정렬 해제 + 위아래 세로 배치) */
+      .hero-right {
+        margin-top: 14px !important;
+        padding-top: 12px !important;
+        border-top: 1px dashed var(--line) !important;
+      }
+
+      .city-stamp {
+        display: inline-block !important;
+        margin-bottom: 8px !important;
+        text-align: left !important;
+      }
+
+      .portrait-box {
+        display: block !important;
+        text-align: left !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+
+      .portrait-inner {
+        display: block !important;
+        width: 120px !important;
+        height: 150px !important;
+        margin-bottom: 8px !important;
+        border: 1.5px solid var(--ink-border) !important;
+      }
+
+      .portrait-empty, .keep-going-script {
+        display: none !important;
+      }
+
+      html[data-theme="night"] .portrait-img.is-day,
+      html[data-theme="day"] .portrait-img.is-night {
+        display: none !important;
+      }
+
+      html[data-theme="night"] .portrait-img.is-night,
+      html[data-theme="day"] .portrait-img.is-day {
+        display: block !important;
+        opacity: 1 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+      }
+
+      .portrait-status-chip {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        max-width: 100% !important;
+        white-space: normal !important;
+        padding: 4px 10px !important;
+      }
+
+      /* 8. 각 섹션과 카드 여백 및 페이지 잘림 방지 */
+      .hero-panel, .section-panel {
+        margin-bottom: 12px !important;
+        padding: 14px !important;
+      }
+
+      .trait-card, .info-card, .goal-card, .project-row-card,
+      .artifact-card, .sar-card, .roadmap-bar, .col-group-label,
+      .cyber-timeline li {
+        margin-bottom: 8px !important;
+        padding: 10px 12px !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+
+  <!-- TOP NAVIGATION -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="header-brand" href="#top" aria-label="조정화 소개 페이지 맨 위로" data-i18n-aria="brand_aria">
+        <span class="brand-slash" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brand_name">조정화</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-label" data-i18n="brand_label">프로필</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="주요 메뉴" data-i18n-aria="nav_aria">
+        <a href="#about" class="is-active" data-i18n="nav_character">성격</a>
+        <a href="#interest" data-i18n="nav_interests">관심분야</a>
+        <a href="#career" data-i18n="nav_career">진로</a>
+        <a href="#activities" data-i18n="nav_experience">경험</a>
+        <a href="#learning" data-i18n="nav_projects">프로젝트</a>
+        <a href="#evidence" data-i18n="nav_evidence">학습 근거</a>
+      </nav>
+
+      <div class="header-right">
+        <!-- 3-Way Theme Switcher: Night / Day / Auto (1-shot 2.5s Smooth Crossfade) -->
+        <div class="theme-segment" role="group" aria-label="테마 모드 선택" data-i18n-aria="theme_group_aria">
+          <button class="seg-btn is-active" type="button" data-theme-choice="night" aria-pressed="true">
+            <span aria-hidden="true">🌙</span>
+            <span data-i18n="mode_night">밤</span>
+          </button>
+          <button class="seg-btn" type="button" data-theme-choice="day" aria-pressed="false">
+            <span aria-hidden="true">☀️</span>
+            <span data-i18n="mode_day">낮</span>
+          </button>
+          <button class="seg-btn" id="pdf-btn" type="button" title="포트폴리오 PDF 저장 및 인쇄">
+            <span aria-hidden="true">📄</span>
+            <span data-i18n="mode_pdf">PDF</span>
+          </button>
+        </div>
+
+        <!-- One-Click Bilingual Switcher (KR <-> EN) -->
+        <button class="lang-btn" id="lang-toggle" type="button" aria-pressed="false" aria-label="한국어와 영어 전환" data-i18n-aria="lang_aria">
+          <span class="lang-pill-active" id="lang-current">한</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-pill-next" id="lang-next">EN</span>
+        </button>
+
+        <a
+          class="header-github-btn"
+          href="https://github.com/susanlove77/t01-profile-website/tree/master"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub 소스 코드 보기 (master 브랜치)"
+          data-tooltip="⚠️ 소스는 master 브랜치에 있습니다"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="메뉴 열기" data-i18n-aria="menu_aria">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <main id="main" class="dashboard-shell">
+    <!-- ====================================================================
+         01. HERO BANNER
+         ==================================================================== -->
+    <section class="hero-panel" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-city-img is-night" src="hero-city.png" alt="" onerror="this.style.display='none'">
+        <img class="hero-city-img is-day" src="hero-city-day.png" alt="" onerror="this.style.display='none'">
+        <svg class="hero-city-fallback" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bright-sky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0e172a"/>
+              <stop offset="50%" stop-color="#182749"/>
+              <stop offset="100%" stop-color="#28193d"/>
+            </linearGradient>
+            <radialGradient id="city-aura" cx="65%" cy="45%" r="50%">
+              <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.32"/>
+              <stop offset="55%" stop-color="#4d6bff" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#0e172a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="520" fill="url(#bright-sky)"/>
+          <rect width="1440" height="520" fill="url(#city-aura)"/>
+          <g fill="#121d36" stroke="#284673" stroke-width="1.5">
+            <rect x="440" y="160" width="84" height="360"/>
+            <rect x="545" y="110" width="102" height="410"/>
+            <rect x="670" y="190" width="76" height="330"/>
+            <rect x="960" y="95" width="110" height="425"/>
+            <rect x="1090" y="155" width="90" height="365"/>
+            <rect x="1200" y="120" width="120" height="400"/>
+          </g>
+          <rect x="985" y="130" width="46" height="160" fill="#fcee0a" opacity="0.88"/>
+          <g fill="#00f0ff" opacity="0.85">
+            <rect x="565" y="140" width="10" height="16"/><rect x="590" y="140" width="10" height="16"/><rect x="615" y="140" width="10" height="16"/>
+            <rect x="1110" y="185" width="10" height="16"/><rect x="1135" y="185" width="10" height="16"/>
+          </g>
+          <g fill="#ff2a85" opacity="0.85">
+            <rect x="545" y="110" width="4" height="150"/>
+            <rect x="1090" y="155" width="4" height="140"/>
+          </g>
+        </svg>
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-hud-wipe" id="hero-hud-wipe"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-left">
+          <p class="panel-eyebrow hero-stagger-1">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n-html="eyebrow_01">PROFILE <span class="slash-accent">//</span> 01 · 조정화</span>
+          </p>
+
+          <h1 class="hero-title hero-stagger-2" id="hero-title" data-i18n-html="hero_title">
+            작은 설정도 놓치지 않고<br>
+            <span>기록과 검증으로 성장하는 <span class="nowrap">보안 인재</span></span>
+          </h1>
+
+          <p class="hero-subtitle hero-stagger-3" data-i18n-html="hero_subtitle">
+            SKT ALEPH에서 네트워크와 정보보안을 배우고 있는 <strong>조정화</strong>입니다.<br>
+            설정 전 한 번 더 확인하는 신중함과 매일의 복습으로 단단한 기본기를 만들어가고 있습니다.
+          </p>
+
+          <div class="hero-meta hero-stagger-4">
+            <span class="meta-badge" data-i18n="meta_1">중국학과 · 독어독문학과 복수전공</span>
+            <span class="meta-badge meta-badge-cyan" data-i18n="meta_2">SKT ALEPH 정보보안 과정 학습 중</span>
+            <span class="meta-badge" data-i18n="meta_3">SQL 개발자(SQLD) 자격 보유</span>
+          </div>
+
+          <div class="hazard-stripes hero-stagger-4" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="hero-right hero-stagger-3">
+          <div class="city-stamp" id="city-stamp" aria-hidden="true">
+            NIGHT CITY<br>
+            SEOUL // 2026
+          </div>
+
+          <button class="portrait-box" id="portrait-btn" type="button" aria-label="프로필 캐릭터 상태 메시지 보기" data-i18n-aria="portrait_aria">
+            <div class="portrait-inner">
+              <img class="portrait-img is-night" src="profile.jpg" alt="조정화 사이버펑크 밤 버전 프로필 일러스트" onerror="this.style.display='none'">
+              <img class="portrait-img is-day" src="profile-day.png" alt="조정화 사이버펑크 낮 버전 프로필 일러스트" onerror="this.style.display='none'">
+              <div class="portrait-empty">
+                <span class="slot-code">ID // JH-01</span>
+                <svg viewBox="0 0 120 130" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="44" r="21" stroke="currentColor" stroke-width="2"/>
+                  <path d="M22 118c5-26 20-39 38-39s33 13 38 39" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span class="slot-text">PROFILE PHOTO</span>
+              </div>
+              <div class="portrait-scan-wipe" aria-hidden="true"></div>
+            </div>
+
+            <span class="portrait-status-chip" id="portrait-chip" aria-live="polite">
+              <span class="status-led" aria-hidden="true"></span>
+              <span id="portrait-chip-text">NIGHT // 시스템 설정 점검 중</span>
+            </span>
+
+            <svg class="keep-going-script" viewBox="0 0 210 68" fill="none" aria-hidden="true">
+              <text x="8" y="48" fill="var(--script-color)" font-family="'Brush Script MT', 'Segoe Script', cursive" font-size="36" font-style="italic" transform="rotate(-7 105 34)">Keep Going</text>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. CHARACTER (3 핵심 강점 & 핵심 가치관)
+         ==================================================================== -->
+    <section class="section-panel reveal" id="about" aria-labelledby="about-title">
+      <div class="section-header">
+        <div>
+          <p class="panel-eyebrow">
+            <span data-i18n="eyebrow_02">성격</span> <span class="slash-accent">//</span> 02
+          </p>
+          <h2 id="about-heading" data-i18n="about_title">나의 세 가지 핵심 성향</h2>
+        </div>
+        <p class="section-lead" data-i18n="about_lead">미리 살피는 신중함과 끝까지 파고드는 기록으로 안정감을 만듭니다.</p>
+      </div>
+
+      <div class="trait-grid-3">
+        <!-- Trait 1 -->
+        <article class="trait-card spotlight-card">
+          <div class="trait-card-head">
+            <div class="trait-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="6.5"/>
+                <path d="M16 16l4.5 4.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="trait-subtag" data-i18n="t1_sub">한 번 더 생각하고, 확인하는 습관</span>
+              <h3 data-i18n="t1_title">01. 신중함</h3>
+            </div>
+          </div>
+
+          <h4 class="trait-headline" data-i18n="t1_head">입력하기 전에 주소와 설정을 먼저 살펴봅니다</h4>
+          <p class="trait-story" data-i18n="t1_story">
+            처음 보는 명령어와 주소가 헷갈려도 바로 입력하지 않고 장비별 IP와 서브넷 마스크를 먼저 확인했습니다. 설정 뒤 결과를 다시 살피며 오류가 생겼을 때 점검할 순서를 익혔습니다.
+          </p>
+
+          <dl class="trait-sar-list">
+            <div>
+              <dt data-i18n="lbl_exp">경험</dt>
+              <dd data-i18n="t1_s">라우터·스위치 IP 설정과 Ping 실습</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_act">행동</dt>
+              <dd data-i18n="t1_a">IP·서브넷 마스크와 명령어의 의미를 먼저 확인</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_res">결과</dt>
+              <dd data-i18n="t1_r">문제 발생 시 어디부터 점검할지 순서 습득</dd>
+            </div>
+          </dl>
+        </article>
+
+        <!-- Trait 2 -->
+        <article class="trait-card is-highlight spotlight-card">
+          <div class="trait-card-head">
+            <div class="trait-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 3l7 3v5c0 4.8-3 8.5-7 10-4-1.5-7-5.2-7-10V6l7-3z"/>
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="trait-subtag" data-i18n="t2_sub">맡은 일은 끝까지, 포기하지 않기</span>
+              <h3 data-i18n="t2_title">02. 책임감</h3>
+            </div>
+          </div>
+
+          <h4 class="trait-headline" data-i18n="t2_head">이해하지 못한 실습도 그냥 지나치지 않습니다</h4>
+          <p class="trait-story" data-i18n="t2_story">
+            수업 시간에 마치지 못한 실습은 다시 살펴보고, 막혔던 부분과 해결한 오류·명령어를 노션에 정리해 두었습니다. 비슷한 문제를 다시 만났을 때 기록을 참고하며 끝까지 마무리합니다.
+          </p>
+
+          <dl class="trait-sar-list">
+            <div>
+              <dt data-i18n="lbl_exp">경험</dt>
+              <dd data-i18n="t2_s">미완료 실습 복습과 오류·명령어 정리</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_act">행동</dt>
+              <dd data-i18n="t2_a">막힌 부분을 다시 살피고 노션에 기록</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_res">결과</dt>
+              <dd data-i18n="t2_r">기록을 참고해 놓친 부분을 다시 공부</dd>
+            </div>
+          </dl>
+        </article>
+
+        <!-- Trait 3 -->
+        <article class="trait-card spotlight-card">
+          <div class="trait-card-head">
+            <div class="trait-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 18h16M6 15v-3M10 15v-6M14 15V7M18 15V4" stroke-linecap="round"/>
+                <path d="M5 10l5-4 4 2 5-5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="trait-subtag" data-i18n="t3_sub">작은 노력도 지속하는 힘</span>
+              <h3 data-i18n="t3_title">03. 꾸준함</h3>
+            </div>
+          </div>
+
+          <h4 class="trait-headline" data-i18n="t3_head">배운 내용을 기록하고 다시 실습하며 익힙니다</h4>
+          <p class="trait-story" data-i18n="t3_story">
+            IT 비전공자로 네트워크와 리눅스를 처음 배울 때는 용어와 명령어가 낯설었습니다. 수업 뒤 배운 내용을 노션에 쉬운 표현으로 바꿔 적고 반복 실습하며 조금씩 익숙해지고 있습니다.
+          </p>
+
+          <dl class="trait-sar-list">
+            <div>
+              <dt data-i18n="lbl_exp">경험</dt>
+              <dd data-i18n="t3_s">네트워크·리눅스 학습 노트와 복습</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_act">행동</dt>
+              <dd data-i18n="t3_a">쉬운 표현으로 정리하고 반복해서 복습</dd>
+            </div>
+            <div>
+              <dt data-i18n="lbl_res">결과</dt>
+              <dd data-i18n="t3_r">낯설던 용어와 명령어가 조금씩 익숙해짐</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. INTERESTS & DAILY LIFE (가로 4열 콤팩트 배치로 스크롤 절약)
+         ==================================================================== -->
+    <section class="section-panel interests-section reveal" id="interest" aria-labelledby="interest-title">
+      <div class="server-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="server-glow" cx="72%" cy="45%" r="58%">
+              <stop offset="0%" stop-color="var(--cyan)" stop-opacity="0.28"/>
+              <stop offset="60%" stop-color="var(--yellow)" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="var(--panel)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="420" height="260" fill="url(#server-glow)"/>
+          <g stroke="var(--cyan)" stroke-opacity="0.52" stroke-width="1.3" fill="var(--card-inner)">
+            <rect x="195" y="16" width="92" height="220" rx="3"/>
+            <rect x="300" y="8" width="102" height="236" rx="3"/>
+          </g>
+          <g fill="var(--cyan)">
+            <rect x="208" y="34" width="66" height="12" rx="1" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="1"/>
+            <circle cx="216" cy="40" r="2.2"/><circle cx="264" cy="40" r="2.2" fill="var(--yellow)"/>
+            <rect x="208" y="58" width="66" height="12" rx="1" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="1"/>
+            <circle cx="216" cy="64" r="2.2"/><circle cx="224" cy="64" r="2.2"/>
+            <rect x="208" y="82" width="66" height="12" rx="1" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="1"/>
+            <circle cx="216" cy="88" r="2.2" fill="var(--yellow)"/>
+            <rect x="208" y="106" width="66" height="12" rx="1" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="1"/>
+          </g>
+          <path d="M274 40 C310 40, 298 96, 330 96" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+          <path d="M274 64 C315 64, 295 122, 335 122" stroke="var(--yellow)" stroke-width="1.6" stroke-opacity="0.85" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <p class="panel-eyebrow">
+            <span data-i18n="eyebrow_03">관심분야 · 일상</span> <span class="slash-accent">//</span> 03
+          </p>
+          <h2 class="section-title" id="interest-title" data-i18n="interest_title">배움이 만드는 더 나은 가능성</h2>
+        </div>
+        <p class="section-lead" data-i18n="interest_lead">연결을 이해하고, 시스템을 살피며, 균형 있는 일상 속에서 에너지를 채웁니다.</p>
+      </div>
+
+      <div class="interest-grid-4">
+        <article class="info-card spotlight-card">
+          <div class="info-card-top">
+            <span class="code-pill" data-i18n="int1_pill">01. 네트워크</span>
+            <span class="role-label" data-i18n="int1_role">연결의 구조</span>
+          </div>
+          <h3 data-i18n="int1_title">네트워크 통신과 접근 제어</h3>
+          <p data-i18n="int1_desc">
+            장비와 IP 주소가 연결되어 데이터를 주고받는 흐름을 배우고 있습니다. VLAN으로 네트워크를 구분하고 라우팅·ACL을 설정하며 접근 제어 원리를 실습했습니다.
+          </p>
+        </article>
+
+        <article class="info-card spotlight-card">
+          <div class="info-card-top">
+            <span class="code-pill" data-i18n="int2_pill">02. 리눅스</span>
+            <span class="role-label" data-i18n="int2_role">시스템의 이해</span>
+          </div>
+          <h3 data-i18n="int2_title">운영체제 원리와 환경 관리</h3>
+          <p data-i18n="int2_desc">
+            리눅스 명령어와 파일 시스템, 사용자·권한 관리 등 운영체제 기본 원리를 익히고 있습니다. 각 명령어의 역할을 이해하며 운영 환경 관리 기초를 쌓고 있습니다.
+          </p>
+        </article>
+
+        <article class="info-card spotlight-card">
+          <div class="info-card-top">
+            <span class="code-pill" data-i18n="int3_pill">03. 정보보안</span>
+            <span class="role-label" data-i18n="int3_role">안전한 환경</span>
+          </div>
+          <h3 data-i18n="int3_title">정보보안 기초와 정책 이해</h3>
+          <p data-i18n="int3_desc">
+            시스템과 네트워크를 안전하게 지키는 보안 원리를 공부하고 있습니다. 접근 통제 정책의 필요성과 작은 설정 차이가 보안 수준에 미치는 영향을 알아가고 있습니다.
+          </p>
+        </article>
+
+        <article class="info-card is-daily spotlight-card">
+          <div class="info-card-top">
+            <span class="code-pill" data-i18n="int4_pill">04. 소소한 일상</span>
+            <span class="role-label" data-i18n="int4_role">DAILY LIFE</span>
+          </div>
+          <h3 data-i18n="int4_title">카페 · 디저트 &amp; OTT · 음악</h3>
+          <p data-i18n="int4_desc">
+            분위기 좋은 카페를 찾아다니며 커피와 케이크, 빵을 즐기는 시간을 좋아합니다. 평소에는 좋아하는 음악을 들으며 기분을 전환하고, 집에서는 넷플릭스나 티빙으로 애니메이션을 보며 편안하게 휴식을 취합니다. 소소한 취향을 즐기며 일상 속 여유를 채워갑니다.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. CAREER & GOALS (희망 직무 vs 단·장기 실행 목표 명확 구분)
+         ==================================================================== -->
+    <section class="section-panel career-section reveal" id="career" aria-labelledby="career-title">
+      <div class="hood-visual" aria-hidden="true">
+        <svg viewBox="0 0 240 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="hood-aura" cx="65%" cy="48%" r="55%">
+              <stop offset="0%" stop-color="var(--magenta)" stop-opacity="0.24"/>
+              <stop offset="55%" stop-color="var(--cyan)" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="var(--panel)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="240" height="220" fill="url(#hood-aura)"/>
+          <path d="M138 36c-24 0-42 18-45 44l-8 44c-16 10-28 28-31 54h164c-3-26-15-44-31-54l-8-44c-3-26-21-44-41-44z" fill="var(--card-inner)" stroke="var(--cyan)" stroke-width="1.5"/>
+          <path d="M138 48c-16 0-28 13-30 31l-4 28c8 11 20 17 34 17s26-6 34-17l-4-28c-2-18-14-31-30-31z" fill="var(--bg)" stroke="var(--magenta)" stroke-width="1.4"/>
+          <path d="M116 84h44" stroke="var(--cyan)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M122 92h32" stroke="var(--yellow)" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+        </svg>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <p class="panel-eyebrow">
+            <span data-i18n="eyebrow_04">진로 · 목표</span> <span class="slash-accent">//</span> 04
+          </p>
+          <h2 class="section-title" id="career-title" data-i18n="career_title">기초 역량을 바탕으로 안전한 환경을 구축하는 목표와 실행 계획</h2>
+        </div>
+        <p class="section-lead" data-i18n="career_lead">네트워크·Linux·정보보안 기초를 바탕으로 보안 엔지니어와 취약점 진단 분야를 준비하고 있습니다.</p>
+      </div>
+
+      <div class="career-split-layout">
+        <!-- Left: Target Roles -->
+        <div class="career-roles-col">
+          <div class="col-group-label is-roles" data-i18n-html="col_roles_head">
+            <span class="col-tag">TARGET ROLES</span> 희망 직무 <span class="col-sub">// 무엇을 할 것인가</span>
+          </div>
+
+          <article class="info-card spotlight-card">
+            <div class="info-card-top">
+              <span class="code-pill" data-i18n="car1_pill">관심 직무 01</span>
+              <span class="role-label">SECURITY ENGINEER</span>
+            </div>
+            <h3 data-i18n="car1_title">보안 엔지니어</h3>
+            <p data-i18n="car1_desc">
+              네트워크와 시스템이 안전하게 운영될 수 있도록 보안 환경을 구축하고 관리하는 일에 관심이 있습니다. 보안 설정을 점검하고 잠재적인 위험을 사전에 예방하는 역할을 해보고 싶습니다.
+            </p>
+          </article>
+
+          <article class="info-card spotlight-card">
+            <div class="info-card-top">
+              <span class="code-pill" data-i18n="car2_pill">관심 직무 02</span>
+              <span class="role-label">VULNERABILITY ASSESSMENT</span>
+            </div>
+            <h3 data-i18n="car2_title">취약점 진단 전문가</h3>
+            <p data-i18n="car2_desc">
+              시스템과 네트워크의 보안 상태를 점검하고, 발견한 취약점의 원인을 분석해 개선 방안을 제시하는 일에 관심이 있습니다. 문제를 찾아내는 것에서 나아가 실제 개선으로 이어지는 과정에 참여하고 싶습니다.
+            </p>
+          </article>
+        </div>
+
+        <!-- Right: Short-term & Long-term Execution Goals -->
+        <div class="career-goals-col">
+          <div class="col-group-label is-goals" data-i18n-html="col_goals_head">
+            <span class="col-tag">MILESTONES</span> 단·장기 실행 목표 <span class="col-sub">// 어떻게 도달할 것인가</span>
+          </div>
+
+          <article class="goal-card spotlight-card">
+            <div class="info-card-top">
+              <span class="code-pill" data-i18n="goal1_pill">단기 목표</span>
+              <span class="role-label" data-i18n="goal1_role">SHORT-TERM · 기본기 &amp; 자격</span>
+            </div>
+            <h3 data-i18n="goal1_title">인프라 기초 자격 취득 및 단독 실습 역량 확보</h3>
+            <p data-i18n="goal1_desc">
+              리눅스마스터 2급과 네트워크관리사 취득을 목표로 시스템 및 네트워크의 핵심 원리를 체계화합니다. 수업에서 다룬 설정과 보안 정책을 도움 없이 단독으로 구현하고 오류를 해결하는 실전 감각을 기릅니다.
+            </p>
+          </article>
+
+          <article class="goal-card is-long spotlight-card">
+            <div class="info-card-top">
+              <span class="code-pill" data-i18n="goal2_pill">장기 목표</span>
+              <span class="role-label" data-i18n="goal2_role">LONG-TERM · 정보보안기사 &amp; 전문화</span>
+            </div>
+            <h3 data-i18n="goal2_title">정보보안기사 취득 및 보안 운영·취약점 진단 전문화</h3>
+            <p data-i18n="goal2_desc">
+              정보보안기사를 취득해 시스템·네트워크 보안과 접근 통제 구조를 깊이 이해합니다. 인프라와 서비스 전반의 보안 위협을 사전에 식별하고 안전한 아키텍처를 설계하는 보안·취약점 진단 전문가로 자리매김합니다.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- 3-Step Learning Roadmap -->
+      <div class="roadmap-bar" aria-label="단계별 학습 방향" data-i18n-aria="roadmap_aria">
+        <span class="roadmap-label" data-i18n="rm_label">학습 방향</span>
+        <ol class="roadmap-steps">
+          <li data-i18n-html="rm_1"><strong>STEP 01</strong> 네트워크 및 통신 구조 이해</li>
+          <li data-i18n-html="rm_2"><strong>STEP 02</strong> Linux 시스템과 보안 설정</li>
+          <li data-i18n-html="rm_3"><strong>STEP 03</strong> 취약점 유형과 진단 기초</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05. EXPERIENCE & 06. PROJECTS (나란히 한눈에 보기)
+         ==================================================================== -->
+    <div class="split-row-2">
+      <!-- 05. EXPERIENCE -->
+      <section class="section-panel reveal" id="activities" aria-labelledby="activities-title">
+        <div class="section-header compact">
+          <div>
+            <p class="panel-eyebrow">
+              <span data-i18n="eyebrow_05">경험</span> <span class="slash-accent">//</span> 05
+            </p>
+            <h2 class="section-title" id="activities-title" data-i18n="act_title">배운 것을 확인하고 기록하며 이어갑니다</h2>
+          </div>
+        </div>
+
+        <ul class="cyber-timeline">
+          <li>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-content">
+              <div class="tl-top">
+                <span class="tl-year" data-i18n="tl1_yr">2026 · 교육 과정</span>
+                <strong>SKT ALEPH</strong>
+              </div>
+              <p data-i18n="tl1_desc">네트워크와 리눅스 등 정보보안 기초를 배우며 실습 경험을 쌓고 있습니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-content">
+              <div class="tl-top">
+                <span class="tl-year" data-i18n="tl2_yr">2026 · 자격 취득</span>
+                <strong data-i18n="tl2_title">SQLD (SQL 개발자 자격)</strong>
+              </div>
+              <p data-i18n="tl2_desc">SQLD 합격 후 SQL 개발자(SQLD) 자격을 보유하고 있습니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-content">
+              <div class="tl-top">
+                <span class="tl-year" data-i18n="tl3_yr">실습 · 신중함</span>
+                <strong data-i18n="tl3_title">네트워크 실습 점검</strong>
+              </div>
+              <p data-i18n="tl3_desc">라우터와 스위치의 IP·서브넷 마스크를 확인하고, 설정 뒤 Ping 결과를 살펴봅니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-content">
+              <div class="tl-top">
+                <span class="tl-year" data-i18n="tl4_yr">기록 · 책임감</span>
+                <strong data-i18n="tl4_title">미완료 실습 복습과 노션 정리</strong>
+              </div>
+              <p data-i18n="tl4_desc">시간 안에 끝내지 못한 실습을 다시 보고, 해결한 오류와 명령어를 노션에 정리합니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-content">
+              <div class="tl-top">
+                <span class="tl-year" data-i18n="tl5_yr">학습 · 꾸준함</span>
+                <strong data-i18n="tl5_title">네트워크 · Linux 개념 정리</strong>
+              </div>
+              <p data-i18n="tl5_desc">수업 뒤 배운 내용을 쉬운 말로 정리하고, 헷갈리는 부분은 다시 읽고 실습합니다.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 06. PROJECTS -->
+      <section class="section-panel projects-section reveal" id="learning" aria-labelledby="learning-title">
+        <!-- Isometric Folder Visual -->
+        <div class="folder-visual" aria-hidden="true">
+          <svg viewBox="0 0 210 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(20, 22)">
+              <path d="M18 28L78 10L96 22L165 8V118L18 142V28Z" fill="var(--folder-back)" stroke="var(--yellow)" stroke-width="1.6"/>
+              <path d="M32 24L145 6V110L32 130V24Z" fill="var(--card-inner)" stroke="var(--cyan)" stroke-width="1.5"/>
+              <line x1="48" y1="42" x2="125" y2="30" stroke="var(--cyan)" stroke-width="2"/>
+              <line x1="48" y1="58" x2="115" y2="47" stroke="var(--text-muted)" stroke-width="1.6"/>
+              <line x1="48" y1="74" x2="105" y2="64" stroke="var(--text-muted)" stroke-width="1.6"/>
+              <path d="M10 52L72 40L88 50L158 36L165 122L18 146L10 52Z" fill="var(--yellow)" fill-opacity="0.92" stroke="var(--ink-border)" stroke-width="1.4"/>
+              <path d="M32 126L146 106" stroke="var(--folder-stripe)" stroke-width="3" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="section-header compact">
+          <div>
+            <p class="panel-eyebrow">
+              <span data-i18n="eyebrow_06">프로젝트</span> <span class="slash-accent">//</span> 06
+            </p>
+            <h2 class="section-title" id="learning-title" data-i18n="proj_title">학습과 경험을 프로젝트로</h2>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <article class="project-row-card spotlight-card">
+            <span class="code-pill" data-i18n="p1_pill">01 · 교육 과정</span>
+            <h3 data-i18n="p1_title">SKT ALEPH 학습 및 실습 아카이브</h3>
+            <p data-i18n="p1_desc">교육과정에서 실제로 진행한 학습 내용과 실습 작업을 확인 가능한 기록으로 정리합니다.</p>
+          </article>
+
+          <article class="project-row-card spotlight-card">
+            <span class="code-pill" data-i18n="p2_pill">02 · 자격증 취득</span>
+            <h3 data-i18n="p2_title">SQL 개발자(SQLD)</h3>
+            <p data-i18n="p2_desc">SQLD 합격 · 데이터 모델링과 SQL 활용 역량을 검증하는 SQL 개발자 자격을 취득했습니다.</p>
+          </article>
+
+          <article class="project-row-card is-upcoming spotlight-card">
+            <span class="code-pill" data-i18n="p3_pill">03 · 실습 기록</span>
+            <h3 data-i18n="p3_title">네트워크 · 제로트러스트 및 리눅스 기초 학습</h3>
+            <p data-i18n="p3_desc">네트워크 기본 구조와 통신 원리, 제로트러스트 기반 접근 통제·보안 자동화 개념을 학습하고 리눅스 명령어 및 시스템 기본 관리 실습을 수행했습니다.</p>
+          </article>
+        </div>
+
+        <div class="hazard-stripes hazard-small" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         07. EVIDENCE (실제 학습·자격 근거 + 보강된 SAR 검증 요약)
+         ==================================================================== -->
+    <section class="section-panel evidence-section reveal" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-header">
+        <div>
+          <p class="panel-eyebrow">
+            <span data-i18n="eyebrow_07">학습 근거</span> <span class="slash-accent">//</span> 07
+          </p>
+          <h2 class="section-title" id="evidence-title" data-i18n="ev_title">확인 가능한 학습 근거 및 기록 (EVIDENCE &amp; SAR)</h2>
+        </div>
+        <p class="section-lead" data-i18n="ev_lead">자격 취득, 교육 이수, 실습 점검, 노션 학습 기록을 통해 배운 과정을 남깁니다.</p>
+      </div>
+
+      <div class="evidence-artifacts-grid">
+        <article class="artifact-card spotlight-card">
+          <div class="artifact-top">
+            <span class="code-pill" data-i18n="ar1_pill">자격 취득</span>
+            <span class="role-label" data-i18n="ar1_role">취득 완료</span>
+          </div>
+          <h3 data-i18n="ar1_title">SQL 개발자 (SQLD) 자격증</h3>
+          <p data-i18n="ar1_desc">SQLD 합격 후 국가공인 SQL 개발자 자격을 보유하고 있으며, 데이터 구조와 SQL 기초 역량을 검증받았습니다.</p>
+        </article>
+
+        <article class="artifact-card spotlight-card">
+          <div class="artifact-top">
+            <span class="code-pill" data-i18n="ar2_pill">교육 과정</span>
+            <span class="role-label" data-i18n="ar2_role">수강 및 실습 중</span>
+          </div>
+          <h3 data-i18n="ar2_title">SKT ALEPH 정보보안 과정</h3>
+          <p data-i18n="ar2_desc">네트워크·Linux·정보보안 기초 커리큘럼에 참여하며 단계별 실습 과제를 수행하고 있습니다.</p>
+        </article>
+
+        <article class="artifact-card spotlight-card">
+          <div class="artifact-top">
+            <span class="code-pill" data-i18n="ar3_pill">실습 검증</span>
+            <span class="role-label" data-i18n="ar3_role">직접 수행</span>
+          </div>
+          <h3 data-i18n="ar3_title">네트워크 · Linux 구성 실습</h3>
+          <p data-i18n="ar3_desc">라우터·스위치 IP 설정, VLAN·라우팅·ACL 구성과 Ping 통신 확인, 리눅스 권한 관리 실습을 직접 수행했습니다.</p>
+        </article>
+
+        <article class="artifact-card spotlight-card">
+          <div class="artifact-top">
+            <span class="code-pill" data-i18n="ar4_pill">노션 기록</span>
+            <span class="role-label" data-i18n="ar4_role">지속 기록</span>
+          </div>
+          <h3 data-i18n="ar4_title">노션 학습 및 오류 해결 노트</h3>
+          <p data-i18n="ar4_desc">수업 후 개념을 쉬운 말로 정리하고, 막혔던 실습의 오류 원인과 명령어를 노션에 기록해 복습 자료로 활용합니다.</p>
+        </article>
+      </div>
+
+      <div class="sar-grid-3">
+        <article class="sar-card spotlight-card">
+          <span class="sar-badge" data-i18n="sar_s_lbl">S · SITUATION (상황)</span>
+          <p data-i18n="sar_s_desc">비전공자로서 네트워크(IP·서브넷·VLAN)와 리눅스 명령어를 처음 접했을 때 용어와 설정 방식이 낯설었습니다. 실습 중 통신 오류나 설정 누락이 발생하면 원인을 한눈에 파악하기 어려웠던 상황이었습니다.</p>
+        </article>
+
+        <article class="sar-card spotlight-card">
+          <span class="sar-badge" data-i18n="sar_a_lbl">A · ACTION (행동)</span>
+          <p data-i18n="sar_a_desc">명령어를 바로 입력하기 전 장비별 IP와 서브넷 마스크를 먼저 대조·확인하는 습관을 들였습니다. 또한 수업 중 막혔거나 미완료된 실습은 노션에 오류 원인과 해결 명령어를 정리한 뒤 반복해서 재실습했습니다.</p>
+        </article>
+
+        <article class="sar-card is-result spotlight-card">
+          <span class="sar-badge" data-i18n="sar_r_lbl">R · RESULT (결과)</span>
+          <p data-i18n="sar_r_desc">문제 발생 시 물리 연결·IP 설정·접근 제어 순으로 점검하는 체계적인 순서를 익혔습니다. 낯설던 CLI 환경과 네트워크 구조가 익숙해지며, 배운 개념을 스스로 실습에 적용할 수 있게 되었습니다.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span data-i18n="footer_left">조정화 // 자기소개 프로필</span>
+      <span data-i18n="footer_right">SKT ALEPH 정보보안 과정</span>
+    </div>
+  </footer>
+</body>
+</html>
